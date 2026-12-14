@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: petclinic
-          image: karimboussema/petclinic:<+pipeline.sequenceId>
+          image: karimboussema/petclinic:<+artifacts.primary.image>
           ports:
             - containerPort: 8080
           resources:
